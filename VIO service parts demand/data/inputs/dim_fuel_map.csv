@@ -1,0 +1,33 @@
+vahan_fuel,fuel_group
+Petrol,Petrol
+Petrol(E20),Petrol
+Petrol/Ethanol,Petrol
+Flex-Fuel(Ethanol),Other
+Ethanol(E100),Other
+Diesel,Diesel
+CNG only,CNG
+Petrol/CNG,CNG
+Petrol(E20)/CNG,CNG
+Dual Diesel/CNG,CNG
+Pure EV,EV
+Electric(BOV),EV
+Strong Hybrid EV,Hybrid
+Plug-in Hybrid EV,Hybrid
+Petrol/Hybrid,Petrol mild hybrid or unclear
+Petrol(E20)/Hybrid,Petrol mild hybrid or unclear
+Diesel/Hybrid,Other
+Petrol/Hybrid/CNG,CNG
+Petrol(E20)/Hybrid/CNG,CNG
+LPG only,Other
+Petrol/LPG,Other
+Petrol(E20)/LPG,Other
+LNG,Other
+Dual Diesel/LNG,Other
+Fuel Cell Hydrogen,Other
+HCNG,Other
+Solar,Other
+Ethanol,Other
+Methanol,Other
+Petrol/Methanol,Other
+Flex-Fuel(Bio-Diesel),Other
+Not Applicable,Other

@@ -1,0 +1,140 @@
+assumption_type,sales_model_or_vehicle,powertrain,key,value,unit,basis,note
+annual_km,Maruti Suzuki Wagon R,,,12000,km per year,assumed,"Standard urban hatchback private baseline (12,000 km/yr)"
+annual_km,Maruti Suzuki Swift,,,12000,km per year,assumed,"Standard hatchback private baseline (12,000 km/yr)"
+annual_km,Maruti Suzuki Dzire,,,20000,km per year,assumed,"Blended private + Tour S fleet baseline (20,000 km/yr)"
+annual_km,Tata Punch,,,12000,km per year,assumed,"Standard micro-SUV private baseline (12,000 km/yr)"
+annual_km,Tata Nexon,,,13500,km per year,assumed,"Compact SUV mixed highway/urban baseline (13,500 km/yr)"
+annual_km,Hyundai Creta,,,15000,km per year,assumed,"Mid-size SUV highway-skewed baseline (15,000 km/yr)"
+annual_km,Maruti Suzuki Ertiga,,,18000,km per year,assumed,"Blended family MPV + Tour M fleet baseline (18,000 km/yr)"
+annual_km,Toyota Innova Hycross,,,18000,km per year,assumed,"Long-distance MPV/hybrid touring baseline (18,000 km/yr)"
+annual_km,Tata Punch EV,EV,,12000,km per year,assumed,"Urban EV commuter baseline (12,000 km/yr)"
+annual_km,Tata Nexon EV,EV,,14000,km per year,assumed,"Compact electric SUV mixed urban/intercity baseline (14,000 km/yr)"
+survival,,,0,1,share of cohort still on road at this age,assumed,Year 0 (current registration year): 100% active on road
+survival,,,1,0.99,share of cohort still on road at this age,assumed,Year 1: 99% active retention (minor total-loss attrition)
+survival,,,2,0.98,share of cohort still on road at this age,assumed,Year 2: 98% active retention
+survival,,,3,0.96,share of cohort still on road at this age,assumed,Year 3: 96% active retention
+qty_per_event,Maruti Suzuki Wagon R,Petrol,spark_plugs,3,plugs per vehicle,observed,1.0L K10C 3-cylinder engine (3 spark plugs)
+qty_per_event,Maruti Suzuki Wagon R,Petrol,brake_fluid,0.5,litres per fill,assumed,Standard MSIL compact DOT 3/4 brake+clutch bleed fill (~0.5 L)
+qty_per_event,Maruti Suzuki Swift,Petrol,spark_plugs,3,plugs per vehicle,observed,"Owner's manual: Z12E engine, 3 cylinders"
+qty_per_event,Maruti Suzuki Swift,Petrol,brake_fluid,0.6,litres per fill,assumed,Standard MSIL hatchback DOT 3/4 brake+clutch bleed fill (~0.6 L)
+qty_per_event,Maruti Suzuki Dzire,Petrol,spark_plugs,3,plugs per vehicle,observed,"Owner's manual: Z12E engine, 3 cylinders"
+qty_per_event,Maruti Suzuki Dzire,Petrol,brake_fluid,0.6,litres per fill,assumed,Standard MSIL sedan DOT 3/4 brake+clutch bleed fill (~0.6 L)
+qty_per_event,Tata Punch,Petrol,spark_plugs,3,plugs per vehicle,assumed,3 cylinders: the manual gives 1199 cc but not the cylinder count
+qty_per_event,Tata Punch,Petrol,brake_fluid,0.65,litres per fill,assumed,Aligned with Punch platform hydraulic circuit (~0.65 L DOT 4)
+qty_per_event,Tata Nexon,Petrol,spark_plugs,3,plugs per vehicle,assumed,3 cylinders: the manual gives 1199 cc but not the cylinder count
+qty_per_event,Tata Nexon,Petrol,brake_fluid,0.7,litres per fill,assumed,Aligned with Nexon hydraulic brake/clutch circuit (~0.70 L DOT 4)
+qty_per_event,Hyundai Creta,Diesel,brake_fluid,0.75,litres per fill,observed,Hyundai India consumables chart: 0.7–0.8 L DOT 4
+qty_per_event,Maruti Suzuki Ertiga,Petrol,spark_plugs,4,plugs per vehicle,observed,1.5L K15C 4-cylinder engine (4 spark plugs)
+qty_per_event,Maruti Suzuki Ertiga,Petrol,brake_fluid,0.7,litres per fill,assumed,Standard MSIL MPV DOT 3/4 brake+clutch bleed fill (~0.7 L)
+qty_per_event,Tata Punch EV,EV,brake_fluid,0.65,litres per fill,observed,Owner's manual p281: 650 ml
+qty_per_event,Tata Punch EV,EV,coolant,4.6,litres per fill,observed,Owner's manual p281: battery cooling 4.6 L
+qty_per_event,Tata Nexon EV,EV,brake_fluid,0.69,litres per fill,observed,Owner's manual p279: 0.69 L (45 kWh); 0.9 L (35 kWh)
+qty_per_event,Tata Nexon EV,EV,coolant,4.7,litres per fill,observed,"Owner's manual p279: battery cooling 4.7 L (45 kWh), 4.6 L (35 kWh)"
+qty_per_event,Maruti Suzuki Wagon R,CNG,spark_plugs,3,plugs per vehicle,observed,1.0L K10C S-CNG 3-cylinder engine (3 spark plugs)
+qty_per_event,Maruti Suzuki Wagon R,CNG,brake_fluid,0.5,litres per fill,assumed,Standard MSIL compact DOT 3/4 brake+clutch bleed fill (~0.5 L)
+qty_per_event,Maruti Suzuki Dzire,CNG,spark_plugs,3,plugs per vehicle,observed,"Owner's manual: Z12E engine, 3 cylinders"
+qty_per_event,Maruti Suzuki Dzire,CNG,brake_fluid,0.6,litres per fill,assumed,Standard MSIL sedan DOT 3/4 brake+clutch bleed fill (~0.6 L)
+qty_per_event,Maruti Suzuki Ertiga,CNG,spark_plugs,4,plugs per vehicle,observed,1.5L K15C S-CNG 4-cylinder engine (4 spark plugs)
+qty_per_event,Maruti Suzuki Ertiga,CNG,brake_fluid,0.7,litres per fill,assumed,Standard MSIL MPV DOT 3/4 brake+clutch bleed fill (~0.7 L)
+qty_per_event,Toyota Innova Hycross,Hybrid,spark_plugs,4,plugs per vehicle,observed,2.0L M20A-FXS 4-cylinder hybrid engine (4 iridium plugs)
+qty_per_event,Toyota Innova Hycross,Hybrid,brake_fluid,0.8,litres per fill,assumed,Mid-size MPV DOT 3/4 hydraulic brake bleed fill (~0.8 L)
+qty_per_event,Tata Punch EV,EV,reduction_gear_oil,0.9,litres per fill,observed,"Owner's manual printed p281: Castrol BOT 350M SAE 75W; 0.9 L (Option I), 1.3 L (Option II)"
+qty_per_event,Tata Nexon EV,EV,reduction_gear_oil,0.9,litres per fill,observed,"Owner's manual printed p279: Castrol BOT130M, SAE 75W90, 0.9 +/- 0.1 L"
+qty_per_event,Toyota Innova Hycross,Hybrid,coolant,5.6,litres per fill,observed,Owner's manual p477: engine coolant 5.6 L (7.2 L with rear AC); PCU coolant is separate and removed
+qty_per_event,Maruti Suzuki Wagon R,Petrol,coolant,3.7,litres per fill,observed,MSIL Fluid Consumables Chart: K10C Big New Wagon R 3.7 L
+qty_per_event,Maruti Suzuki Swift,Petrol,coolant,3.9,litres per fill,observed,Owner's manual PDF p398: 3.9 L petrol
+qty_per_event,Maruti Suzuki Dzire,Petrol,coolant,3.9,litres per fill,observed,Owner's manual PDF p429: 3.9 L petrol
+qty_per_event,Tata Punch,Petrol,coolant,4,litres per fill,observed,Tata Punch 1.2L Revotron service schedule: ~4.0 L
+qty_per_event,Tata Nexon,Petrol,coolant,5.5,litres per fill,observed,Owner's manual p238: 5.5 L petrol
+qty_per_event,Hyundai Creta,Diesel,coolant,7.2,litres per fill,observed,Hyundai Creta 1.5L U2 CRDi Diesel spec: 7.2 L
+qty_per_event,Maruti Suzuki Ertiga,Petrol,coolant,4.5,litres per fill,observed,MSIL Fluid Consumables Chart: Ertiga K15C MT 4.5 L
+qty_per_event,Maruti Suzuki Wagon R,CNG,coolant,3.7,litres per fill,assumed,Owner's manual: K10C 3.7 L; same engine assumed for CNG
+qty_per_event,Maruti Suzuki Dzire,CNG,coolant,4.07,litres per fill,observed,Owner's manual PDF p429: 4.07 L CNG
+qty_per_event,Maruti Suzuki Ertiga,CNG,coolant,4.5,litres per fill,observed,MSIL Fluid Consumables Chart: Ertiga K15C CNG 4.5 L
+qty_per_event,Maruti Suzuki Wagon R,Petrol,oil_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Wagon R,Petrol,air_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Wagon R,Petrol,cabin_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Swift,Petrol,oil_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Swift,Petrol,air_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Swift,Petrol,cabin_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Dzire,Petrol,oil_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Dzire,Petrol,air_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Dzire,Petrol,cabin_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Tata Punch,Petrol,oil_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Tata Punch,Petrol,air_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Tata Nexon,Petrol,oil_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Tata Nexon,Petrol,air_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Tata Nexon,Petrol,cabin_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Hyundai Creta,Diesel,oil_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Hyundai Creta,Diesel,air_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Hyundai Creta,Diesel,cabin_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Ertiga,Petrol,oil_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Ertiga,Petrol,air_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Ertiga,Petrol,cabin_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Tata Punch EV,EV,cabin_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Tata Nexon EV,EV,cabin_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Wagon R,CNG,oil_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Wagon R,CNG,air_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Wagon R,CNG,cabin_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Dzire,CNG,oil_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Dzire,CNG,air_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Dzire,CNG,cabin_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Ertiga,CNG,oil_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Ertiga,CNG,air_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Maruti Suzuki Ertiga,CNG,cabin_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Toyota Innova Hycross,Hybrid,oil_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Toyota Innova Hycross,Hybrid,air_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Toyota Innova Hycross,Hybrid,cabin_filter,1,pieces,assumed,One filter per replacement
+qty_per_event,Hyundai Creta,Diesel,fuel_filter,1,pieces,assumed,One filter per replacement
+fuel_split,Maruti Suzuki Wagon R,Petrol,2023,0.485,share of model registrations (must sum to 1 per model and FY),assumed,1 - CNG share
+fuel_split,Maruti Suzuki Wagon R,Petrol,2024,0.485,share of model registrations (must sum to 1 per model and FY),assumed,1 - CNG share
+fuel_split,Maruti Suzuki Wagon R,Petrol,2025,0.485,share of model registrations (must sum to 1 per model and FY),observed,1 - CNG share
+fuel_split,Maruti Suzuki Wagon R,Petrol,2026,0.465,share of model registrations (must sum to 1 per model and FY),observed,1 - CNG share
+fuel_split,Maruti Suzuki Swift,Petrol,2023,1,share of model registrations (must sum to 1 per model and FY),assumed,Swift CNG (launched 2024) approximated by the petrol schedule
+fuel_split,Maruti Suzuki Swift,Petrol,2024,1,share of model registrations (must sum to 1 per model and FY),assumed,Swift CNG (launched 2024) approximated by the petrol schedule
+fuel_split,Maruti Suzuki Swift,Petrol,2025,1,share of model registrations (must sum to 1 per model and FY),assumed,Swift CNG (launched 2024) approximated by the petrol schedule
+fuel_split,Maruti Suzuki Swift,Petrol,2026,1,share of model registrations (must sum to 1 per model and FY),assumed,Swift CNG (launched 2024) approximated by the petrol schedule
+fuel_split,Maruti Suzuki Dzire,Petrol,2023,0.461,share of model registrations (must sum to 1 per model and FY),assumed,1 - CNG share
+fuel_split,Maruti Suzuki Dzire,Petrol,2024,0.461,share of model registrations (must sum to 1 per model and FY),assumed,1 - CNG share
+fuel_split,Maruti Suzuki Dzire,Petrol,2025,0.461,share of model registrations (must sum to 1 per model and FY),observed,1 - CNG share
+fuel_split,Maruti Suzuki Dzire,Petrol,2026,0.409,share of model registrations (must sum to 1 per model and FY),observed,1 - CNG share
+fuel_split,Tata Punch,Petrol,2023,1,share of model registrations (must sum to 1 per model and FY),assumed,All non-EV Punch mapped to the petrol schedule (CNG variant approximated)
+fuel_split,Tata Punch,Petrol,2024,0.99,share of model registrations (must sum to 1 per model and FY),assumed,All non-EV Punch mapped to the petrol schedule (CNG variant approximated)
+fuel_split,Tata Punch,Petrol,2025,0.907,share of model registrations (must sum to 1 per model and FY),assumed,All non-EV Punch mapped to the petrol schedule (CNG variant approximated)
+fuel_split,Tata Punch,Petrol,2026,0.907,share of model registrations (must sum to 1 per model and FY),assumed,All non-EV Punch mapped to the petrol schedule (CNG variant approximated)
+fuel_split,Tata Nexon,Petrol,2023,0.865,share of model registrations (must sum to 1 per model and FY),assumed,All non-EV Nexon mapped to the petrol schedule (diesel and CNG variants approximated)
+fuel_split,Tata Nexon,Petrol,2024,0.865,share of model registrations (must sum to 1 per model and FY),assumed,All non-EV Nexon mapped to the petrol schedule (diesel and CNG variants approximated)
+fuel_split,Tata Nexon,Petrol,2025,0.865,share of model registrations (must sum to 1 per model and FY),assumed,All non-EV Nexon mapped to the petrol schedule (diesel and CNG variants approximated)
+fuel_split,Tata Nexon,Petrol,2026,0.865,share of model registrations (must sum to 1 per model and FY),assumed,All non-EV Nexon mapped to the petrol schedule (diesel and CNG variants approximated)
+fuel_split,Hyundai Creta,Diesel,2023,0.44,share of model registrations (must sum to 1 per model and FY),assumed,Carried from the 44% figure
+fuel_split,Hyundai Creta,Diesel,2024,0.44,share of model registrations (must sum to 1 per model and FY),assumed,Carried from the 44% figure
+fuel_split,Hyundai Creta,Diesel,2025,0.44,share of model registrations (must sum to 1 per model and FY),assumed,Carried from the 44% figure
+fuel_split,Hyundai Creta,Diesel,2026,0.44,share of model registrations (must sum to 1 per model and FY),observed,Autocar India: 44% of Creta sales are diesel (period not stated); carried to all years
+fuel_split,Maruti Suzuki Ertiga,Petrol,2023,0.32,share of model registrations (must sum to 1 per model and FY),assumed,1 - CNG share
+fuel_split,Maruti Suzuki Ertiga,Petrol,2024,0.32,share of model registrations (must sum to 1 per model and FY),assumed,1 - CNG share
+fuel_split,Maruti Suzuki Ertiga,Petrol,2025,0.32,share of model registrations (must sum to 1 per model and FY),observed,1 - CNG share
+fuel_split,Maruti Suzuki Ertiga,Petrol,2026,0.268,share of model registrations (must sum to 1 per model and FY),observed,1 - CNG share
+fuel_split,Tata Punch,EV,2023,0,share of model registrations (must sum to 1 per model and FY),assumed,"Punch EV launched Jan 2024, so FY2023 is 0"
+fuel_split,Tata Punch,EV,2024,0.01,share of model registrations (must sum to 1 per model and FY),assumed,"Assumed; FY2024 had about 2.5 months of sales, FY2025 carried from FY2026"
+fuel_split,Tata Punch,EV,2025,0.093,share of model registrations (must sum to 1 per model and FY),assumed,"Assumed; FY2024 had about 2.5 months of sales, FY2025 carried from FY2026"
+fuel_split,Tata Punch,EV,2026,0.093,share of model registrations (must sum to 1 per model and FY),observed,"FY2026: 17,117 Punch EV / 183,980 (AutoPunditz)"
+fuel_split,Tata Nexon,EV,2023,0.135,share of model registrations (must sum to 1 per model and FY),assumed,Carried back from FY2026; replace with AutoPunditz FY-specific EV sales
+fuel_split,Tata Nexon,EV,2024,0.135,share of model registrations (must sum to 1 per model and FY),assumed,Carried back from FY2026; replace with AutoPunditz FY-specific EV sales
+fuel_split,Tata Nexon,EV,2025,0.135,share of model registrations (must sum to 1 per model and FY),assumed,Carried back from FY2026; replace with AutoPunditz FY-specific EV sales
+fuel_split,Tata Nexon,EV,2026,0.135,share of model registrations (must sum to 1 per model and FY),observed,"FY2026: 29,197 Nexon EV / 216,054 (AutoPunditz)"
+fuel_split,Maruti Suzuki Wagon R,CNG,2023,0.515,share of model registrations (must sum to 1 per model and FY),assumed,Carried back from FY2025; likely overstates earlier CNG share. Replace using the FY2023/FY2024 Maruti fuel-mix reports
+fuel_split,Maruti Suzuki Wagon R,CNG,2024,0.515,share of model registrations (must sum to 1 per model and FY),assumed,Carried back from FY2025; likely overstates earlier CNG share. Replace using the FY2023/FY2024 Maruti fuel-mix reports
+fuel_split,Maruti Suzuki Wagon R,CNG,2025,0.515,share of model registrations (must sum to 1 per model and FY),observed,AutoPunditz/CNG sales report: CNG units / model total
+fuel_split,Maruti Suzuki Wagon R,CNG,2026,0.535,share of model registrations (must sum to 1 per model and FY),observed,AutoPunditz/CNG sales report: CNG units / model total
+fuel_split,Maruti Suzuki Dzire,CNG,2023,0.539,share of model registrations (must sum to 1 per model and FY),assumed,Carried back from FY2025; likely overstates earlier CNG share. Replace using the FY2023/FY2024 Maruti fuel-mix reports
+fuel_split,Maruti Suzuki Dzire,CNG,2024,0.539,share of model registrations (must sum to 1 per model and FY),assumed,Carried back from FY2025; likely overstates earlier CNG share. Replace using the FY2023/FY2024 Maruti fuel-mix reports
+fuel_split,Maruti Suzuki Dzire,CNG,2025,0.539,share of model registrations (must sum to 1 per model and FY),observed,AutoPunditz/CNG sales report: CNG units / model total
+fuel_split,Maruti Suzuki Dzire,CNG,2026,0.591,share of model registrations (must sum to 1 per model and FY),observed,AutoPunditz/CNG sales report: CNG units / model total
+fuel_split,Maruti Suzuki Ertiga,CNG,2023,0.68,share of model registrations (must sum to 1 per model and FY),assumed,Carried back from FY2025; likely overstates earlier CNG share. Replace using the FY2023/FY2024 Maruti fuel-mix reports
+fuel_split,Maruti Suzuki Ertiga,CNG,2024,0.68,share of model registrations (must sum to 1 per model and FY),assumed,Carried back from FY2025; likely overstates earlier CNG share. Replace using the FY2023/FY2024 Maruti fuel-mix reports
+fuel_split,Maruti Suzuki Ertiga,CNG,2025,0.68,share of model registrations (must sum to 1 per model and FY),observed,AutoPunditz/CNG sales report: CNG units / model total
+fuel_split,Maruti Suzuki Ertiga,CNG,2026,0.732,share of model registrations (must sum to 1 per model and FY),observed,AutoPunditz/CNG sales report: CNG units / model total
+fuel_split,Toyota Innova Hycross,Hybrid,2023,0.7,share of model registrations (must sum to 1 per model and FY),assumed,"Low confidence: Sep 2026 had 3,143 Hycross hybrid units against about 4,400 a month in FY2026. Test 0.5-0.8"
+fuel_split,Toyota Innova Hycross,Hybrid,2024,0.7,share of model registrations (must sum to 1 per model and FY),assumed,"Low confidence: Sep 2026 had 3,143 Hycross hybrid units against about 4,400 a month in FY2026. Test 0.5-0.8"
+fuel_split,Toyota Innova Hycross,Hybrid,2025,0.7,share of model registrations (must sum to 1 per model and FY),assumed,"Low confidence: Sep 2026 had 3,143 Hycross hybrid units against about 4,400 a month in FY2026. Test 0.5-0.8"
+fuel_split,Toyota Innova Hycross,Hybrid,2026,0.7,share of model registrations (must sum to 1 per model and FY),assumed,"Low confidence: Sep 2026 had 3,143 Hycross hybrid units against about 4,400 a month in FY2026. Test 0.5-0.8"

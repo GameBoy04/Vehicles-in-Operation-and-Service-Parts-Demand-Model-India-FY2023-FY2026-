@@ -1,0 +1,76 @@
+schedule_id,proxy_vehicle,segment_bucket,powertrain,component_key,action_type,interval_km,interval_months,severity_factor,source_note,verification_status
+SCH_001,Maruti Suzuki Wagon R,Hatchback,Petrol,oil_filter,Replace,10000,12,1,"WagonR owner's manual, PDF p197",Verified
+SCH_002,Maruti Suzuki Wagon R,Hatchback,Petrol,air_filter,Clean_Replace,40000,,1,"WagonR owner's manual, PDF p197. Clean every 5000 km (2500 if dusty), replace at 40000 km",Verified
+SCH_003,Maruti Suzuki Wagon R,Hatchback,Petrol,cabin_filter,Replace,30000,36,1,"WagonR owner's manual, PDF p199",Verified
+SCH_004,Maruti Suzuki Wagon R,Hatchback,Petrol,spark_plugs,Replace,100000,84,1,"WagonR owner's manual, PDF p197. Petrol interval",Verified
+SCH_005,Maruti Suzuki Wagon R,Hatchback,Petrol,brake_fluid,Replace,40000,24,1,"WagonR owner's manual, PDF p198",Verified
+SCH_006,Maruti Suzuki Swift,Hatchback,Petrol,oil_filter,Replace,10000,12,1,"Swift owner's manual, PDF p314",Verified
+SCH_007,Maruti Suzuki Swift,Hatchback,Petrol,air_filter,Clean_Replace,40000,,1,"Swift owner's manual, PDF p314. Clean every 5000 km (2500 if dusty), replace at 40000 km",Verified
+SCH_008,Maruti Suzuki Swift,Hatchback,Petrol,cabin_filter,Replace,30000,36,1,"Swift owner's manual, PDF p317",Verified
+SCH_009,Maruti Suzuki Swift,Hatchback,Petrol,spark_plugs,Replace,100000,84,1,"Swift owner's manual, PDF p314. Petrol interval",Verified
+SCH_010,Maruti Suzuki Swift,Hatchback,Petrol,brake_fluid,Replace,40000,24,1,"Swift owner's manual, PDF p315",Verified
+SCH_011,Maruti Suzuki Dzire,Sedan,Petrol,oil_filter,Replace,10000,12,1,"Dzire owner's manual, PDF p349",Verified
+SCH_012,Maruti Suzuki Dzire,Sedan,Petrol,air_filter,Clean_Replace,40000,,1,"Dzire owner's manual, PDF p349. Clean every 5000 km (2500 if dusty), replace at 40000 km",Verified
+SCH_013,Maruti Suzuki Dzire,Sedan,Petrol,cabin_filter,Replace,30000,36,1,"Dzire owner's manual, PDF p352",Verified
+SCH_014,Maruti Suzuki Dzire,Sedan,Petrol,spark_plugs,Replace,100000,84,1,"Dzire owner's manual, PDF p349. Petrol interval",Verified
+SCH_015,Maruti Suzuki Dzire,Sedan,Petrol,brake_fluid,Replace,40000,24,1,"Dzire owner's manual, PDF p350",Verified
+SCH_016,Tata Punch,Micro_SUV,Petrol,oil_filter,Replace,15000,12,1,"Punch owner's manual, PDF p201",Verified
+SCH_017,Tata Punch,Micro_SUV,Petrol,air_filter,Replace,45000,36,1,"Punch owner's manual, PDF p201. Clean every 15000 km / 12 months",Verified
+SCH_018,Tata Punch,Micro_SUV,Petrol,cabin_filter,Clean,7500,6,1,"Punch owner's manual, PDF p203. Manual says clean at every service; no replacement interval",Verified
+SCH_019,Tata Punch,Micro_SUV,Petrol,spark_plugs,Replace,45000,36,1,"Punch owner's manual, PDF p201",Verified
+SCH_020,Tata Punch,Micro_SUV,Petrol,brake_fluid,Replace,45000,24,1,"Punch owner's manual, PDF p202",Verified
+SCH_021,Tata Nexon,Compact_SUV,Petrol,oil_filter,Replace,15000,12,1,"Nexon owner's manual, PDF p276",Verified
+SCH_022,Tata Nexon,Compact_SUV,Petrol,air_filter,Replace,45000,36,1,"Nexon owner's manual, PDF p277. Clean every 15000 km / 12 months",Verified
+SCH_023,Tata Nexon,Compact_SUV,Petrol,cabin_filter,Replace,15000,12,1,"Nexon owner's manual, PDF p280",Verified
+SCH_024,Tata Nexon,Compact_SUV,Petrol,spark_plugs,Replace,30000,24,1,"Nexon owner's manual, PDF p277",Verified
+SCH_025,Tata Nexon,Compact_SUV,Petrol,brake_fluid,Replace,45000,24,1,"Nexon owner's manual, PDF p278",Verified
+SCH_026,Hyundai Creta,Mid_SUV,Diesel,oil_filter,Replace,10000,12,1,"Creta diesel service manual, PDF p329. Severe use: 5000 km / 6 months",Verified
+SCH_027,Hyundai Creta,Mid_SUV,Diesel,air_filter,Clean_Replace,20000,24,1,"Creta diesel service manual, PDF p329. Clean at 10000 km, replace at 20000 km",Verified
+SCH_028,Hyundai Creta,Mid_SUV,Diesel,cabin_filter,Replace,20000,24,1,"Creta diesel service manual, PDF p330. Clean at 10000 km",Verified
+SCH_029,Hyundai Creta,Mid_SUV,Diesel,brake_fluid,Replace,45000,36,1,https://www.hyundai.com/in/en/connect-to-service/hyundai-service/periodic-maintenance-frequency,Verified
+SCH_030,Maruti Suzuki Ertiga,MPV,Petrol,oil_filter,Replace,10000,12,1,"Ertiga owner's manual, PDF p282",Verified
+SCH_031,Maruti Suzuki Ertiga,MPV,Petrol,air_filter,Clean_Replace,40000,,1,"Ertiga owner's manual, PDF p282. Clean every 5000 km (2500 if dusty), replace at 40000 km",Verified
+SCH_032,Maruti Suzuki Ertiga,MPV,Petrol,cabin_filter,Replace,30000,36,1,"Ertiga owner's manual, PDF p284. Ertiga also lists a PM2.5 filter (if equipped): replace every 10000 km / 12 months",Verified
+SCH_033,Maruti Suzuki Ertiga,MPV,Petrol,spark_plugs,Replace,100000,84,1,"Ertiga owner's manual, PDF p282. Petrol interval",Verified
+SCH_034,Maruti Suzuki Ertiga,MPV,Petrol,brake_fluid,Replace,40000,24,1,"Ertiga owner's manual, PDF p283",Verified
+SCH_035,Tata Punch EV,Micro_SUV,EV,cabin_filter,Replace,15000,12,1,"Punch EV owner's manual, PDF p300. Pollen filter, if applicable",Verified
+SCH_036,Tata Punch EV,Micro_SUV,EV,brake_fluid,Replace,45000,24,1,"Punch EV owner's manual, PDF p298",Verified
+SCH_037,Tata Punch EV,Micro_SUV,EV,coolant,Replace,60000,36,1,"Punch EV owner's manual, PDF p297. Battery and traction cooling systems",Verified
+SCH_038,Tata Nexon EV,Compact_SUV,EV,cabin_filter,Replace,15000,12,1,"Nexon EV owner's manual, PDF p308. Pollen filter, if applicable",Verified
+SCH_039,Tata Nexon EV,Compact_SUV,EV,brake_fluid,Replace,45000,24,1,"Nexon EV owner's manual, PDF p307",Verified
+SCH_040,Tata Nexon EV,Compact_SUV,EV,coolant,Replace,60000,36,1,"Nexon EV owner's manual, PDF p306. Battery and traction cooling systems",Verified
+SCH_041,Maruti Suzuki Wagon R,Hatchback,CNG,oil_filter,Replace,10000,12,1,"WagonR owner's manual, PDF p197",Verified
+SCH_042,Maruti Suzuki Wagon R,Hatchback,CNG,air_filter,Clean_Replace,40000,,1,"WagonR owner's manual, PDF p197. Clean every 5000 km (2500 if dusty), replace at 40000 km",Verified
+SCH_043,Maruti Suzuki Wagon R,Hatchback,CNG,cabin_filter,Replace,30000,36,1,"WagonR owner's manual, PDF p199",Verified
+SCH_044,Maruti Suzuki Wagon R,Hatchback,CNG,spark_plugs,Replace,50000,48,1,"WagonR owner's manual, PDF p197. CNG interval",Verified
+SCH_045,Maruti Suzuki Wagon R,Hatchback,CNG,brake_fluid,Replace,40000,24,1,"WagonR owner's manual, PDF p198",Verified
+SCH_046,Maruti Suzuki Dzire,Sedan,CNG,oil_filter,Replace,10000,12,1,"Dzire owner's manual, PDF p349",Verified
+SCH_047,Maruti Suzuki Dzire,Sedan,CNG,air_filter,Clean_Replace,40000,,1,"Dzire owner's manual, PDF p349. Clean every 5000 km (2500 if dusty), replace at 40000 km",Verified
+SCH_048,Maruti Suzuki Dzire,Sedan,CNG,cabin_filter,Replace,30000,36,1,"Dzire owner's manual, PDF p352",Verified
+SCH_049,Maruti Suzuki Dzire,Sedan,CNG,spark_plugs,Replace,50000,48,1,"Dzire owner's manual, PDF p349. CNG interval",Verified
+SCH_050,Maruti Suzuki Dzire,Sedan,CNG,brake_fluid,Replace,40000,24,1,"Dzire owner's manual, PDF p350",Verified
+SCH_051,Maruti Suzuki Ertiga,MPV,CNG,oil_filter,Replace,10000,12,1,"Ertiga owner's manual, PDF p282",Verified
+SCH_052,Maruti Suzuki Ertiga,MPV,CNG,air_filter,Clean_Replace,40000,,1,"Ertiga owner's manual, PDF p282. Clean every 5000 km (2500 if dusty), replace at 40000 km",Verified
+SCH_053,Maruti Suzuki Ertiga,MPV,CNG,cabin_filter,Replace,30000,36,1,"Ertiga owner's manual, PDF p284. Ertiga also lists a PM2.5 filter (if equipped): replace every 10000 km / 12 months",Verified
+SCH_054,Maruti Suzuki Ertiga,MPV,CNG,spark_plugs,Replace,50000,48,1,"Ertiga owner's manual, PDF p282. CNG interval",Verified
+SCH_055,Maruti Suzuki Ertiga,MPV,CNG,brake_fluid,Replace,40000,24,1,"Ertiga owner's manual, PDF p283",Verified
+SCH_056,Toyota Innova Hycross,MPV,Hybrid,oil_filter,Replace,10000,12,1,"Innova Hycross owner's manual, PDF p367",Verified
+SCH_057,Toyota Innova Hycross,MPV,Hybrid,air_filter,Replace,40000,48,1,"Innova Hycross owner's manual, PDF p367. Inspect at 20000 km / 24 months",Verified
+SCH_058,Toyota Innova Hycross,MPV,Hybrid,cabin_filter,Replace,20000,,1,"Innova Hycross owner's manual, PDF p368. Severe dusty use: 10000 or 15000 km by filter type",Verified
+SCH_059,Toyota Innova Hycross,MPV,Hybrid,spark_plugs,Replace,100000,,1,"Innova Hycross owner's manual, PDF p367",Verified
+SCH_060,Toyota Innova Hycross,MPV,Hybrid,brake_fluid,Replace,40000,24,1,"Innova Hycross owner's manual, PDF p368",Verified
+SCH_061,Toyota Innova Hycross,MPV,Hybrid,hybrid_battery_cooling_filter,Clean,30000,,1,"Innova Hycross owner's manual, PDF p368. Check every 10000 km",Verified
+SCH_062,Tata Punch EV,Micro_SUV,EV,reduction_gear_oil,Replace,30000,24,1,"Owner's manual PDF p299. First change at 7500 km / 6 months, then every 30000 km / 24 months",Verified
+SCH_063,Tata Nexon EV,Compact_SUV,EV,reduction_gear_oil,Replace,30000,24,1,"Owner's manual PDF p308. First change at 7500 km / 6 months, then every 30000 km / 24 months",Verified
+SCH_064,Toyota Innova Hycross,MPV,Hybrid,coolant,Replace,160000,,1,"Owner's manual PDF p368 note 2. Engine coolant: first at 160000 km, then every 80000 km",Verified
+SCH_065,Maruti Suzuki Wagon R,Hatchback,Petrol,coolant,Replace,100000,60,1,"Owner's manual PDF p197. Super (blue) coolant assumed: first at 100000 km / 60 months, then every 40000 km / 24 months. Standard (yellow): every 20000 km / 24 months",Verified
+SCH_066,Maruti Suzuki Swift,Hatchback,Petrol,coolant,Replace,100000,60,1,"Owner's manual PDF p314. Super (blue) coolant assumed: first at 100000 km / 60 months, then every 40000 km / 24 months. Standard (yellow): every 20000 km / 24 months",Verified
+SCH_067,Maruti Suzuki Dzire,Sedan,Petrol,coolant,Replace,100000,60,1,"Owner's manual PDF p349. Super (blue) coolant assumed: first at 100000 km / 60 months, then every 40000 km / 24 months. Standard (yellow): every 20000 km / 24 months",Verified
+SCH_068,Tata Punch,Micro_SUV,Petrol,coolant,Replace,60000,36,1,Owner's manual PDF p201,Verified
+SCH_069,Tata Nexon,Compact_SUV,Petrol,coolant,Replace,60000,36,1,Owner's manual PDF p277,Verified
+SCH_070,Hyundai Creta,Mid_SUV,Diesel,coolant,Replace,200000,120,1,"Creta diesel service manual, PDF p329. First at 200000 km / 120 months, then every 30000 km / 24 months",Verified
+SCH_071,Maruti Suzuki Ertiga,MPV,Petrol,coolant,Replace,100000,60,1,"Owner's manual PDF p282. Super (blue) coolant assumed: first at 100000 km / 60 months, then every 40000 km / 24 months. Standard (yellow): every 20000 km / 24 months",Verified
+SCH_072,Maruti Suzuki Wagon R,Hatchback,CNG,coolant,Replace,100000,60,1,"Owner's manual PDF p197. Super (blue) coolant assumed: first at 100000 km / 60 months, then every 40000 km / 24 months. Standard (yellow): every 20000 km / 24 months",Verified
+SCH_073,Maruti Suzuki Dzire,Sedan,CNG,coolant,Replace,100000,60,1,"Owner's manual PDF p349. Super (blue) coolant assumed: first at 100000 km / 60 months, then every 40000 km / 24 months. Standard (yellow): every 20000 km / 24 months",Verified
+SCH_074,Maruti Suzuki Ertiga,MPV,CNG,coolant,Replace,100000,60,1,"Owner's manual PDF p282. Super (blue) coolant assumed: first at 100000 km / 60 months, then every 40000 km / 24 months. Standard (yellow): every 20000 km / 24 months",Verified
+SCH_075,Hyundai Creta,Mid_SUV,Diesel,fuel_filter,Replace,20000,24,1,"Creta diesel service manual, PDF p330. Fuel filter cartridge",Verified

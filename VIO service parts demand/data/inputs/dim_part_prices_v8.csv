@@ -1,0 +1,58 @@
+price_id,proxy_vehicle,component_key,part_tier,manufacturer/supplier,unit_price_inr,url,notes,pack_size_l,pack_size_basis
+PRC_001,Maruti Suzuki Wagon R,oil_filter,Genuine_OEM,OEM,105,https://boodmo.com/catalog/part-assy_oil_filter-6772013/,,,
+PRC_002,Maruti Suzuki Wagon R,air_filter,Genuine_OEM,OEM,320,https://boodmo.com/catalog/part-13780m68pa0-31611834/,,,
+PRC_003,Maruti Suzuki Wagon R,cabin_filter,Genuine_OEM,OEM,149,https://boodmo.com/catalog/part-filter_a_c-47916692/,,,
+PRC_004,Maruti Suzuki Wagon R,spark_plugs,Genuine_OEM,OEM,564,https://boodmo.com/catalog/part-09482m00651-31595045/,NGK ILZKR6F11 spark plug is the factory standard,,
+PRC_005,Maruti Suzuki Wagon R,brake_fluid,Genuine_OEM,OEM,174,https://boodmo.com/catalog/part-brake_fluid_gc_1500aa_250_ml_pack-36627844/,250 mL DOT 3,0.25,documented (price note: 250 mL)
+PRC_006,Maruti Suzuki Wagon R,coolant,Genuine_OEM,OEM,327,https://boodmo.com/catalog/part-super_long_life_coolant_1l-58466273/,1L Super Long Life Blue,1,documented (price note: 1 L)
+PRC_007,Maruti Suzuki Swift,oil_filter,Genuine_OEM,OEM,105,https://boodmo.com/catalog/part-assy_oil_filter-6772013/,Same part for 3rd and 4th gen,,
+PRC_008,Maruti Suzuki Swift,air_filter,Genuine_OEM,OEM,320,https://boodmo.com/catalog/part-13780m68pa0-31611834/,,,
+PRC_009,Maruti Suzuki Swift,cabin_filter,Genuine_OEM,OEM,479,https://boodmo.com/catalog/part-cabin_air_filter_pm_2_5_baleno-50392823/,,,
+PRC_010,Maruti Suzuki Swift,spark_plugs,Genuine_OEM,OEM,564,https://boodmo.com/catalog/part-09482m00651-31595045/,NGK ILZKR6F11 spark plug is the factory standard,,
+PRC_011,Maruti Suzuki Swift,brake_fluid,Genuine_OEM,OEM,174,https://boodmo.com/catalog/part-brake_fluid_gc_1500aa_250_ml_pack-36627844/,250 mL DOT 3,0.25,documented (price note: 250 mL)
+PRC_012,Maruti Suzuki Swift,coolant,Genuine_OEM,OEM,327,https://boodmo.com/catalog/part-super_long_life_coolant_1l-58466273/,1L Super Long Life Blue,1,documented (price note: 1 L)
+PRC_013,Maruti Suzuki Dzire,oil_filter,Genuine_OEM,OEM,105,https://boodmo.com/catalog/part-assy_oil_filter-6772013/,Same part for 3rd and 4th gen,,
+PRC_014,Maruti Suzuki Dzire,air_filter,Genuine_OEM,OEM,320,https://boodmo.com/catalog/part-13780m68pa0-31611834/,,,
+PRC_015,Maruti Suzuki Dzire,cabin_filter,Genuine_OEM,OEM,479,https://boodmo.com/catalog/part-cabin_air_filter_pm_2_5_baleno-50392823/,,,
+PRC_016,Maruti Suzuki Dzire,spark_plugs,Genuine_OEM,OEM,564,https://boodmo.com/catalog/part-09482m00651-31595045/,NGK ILZKR6F11 spark plug is the factory standard,,
+PRC_017,Maruti Suzuki Dzire,brake_fluid,Genuine_OEM,OEM,174,https://boodmo.com/catalog/part-brake_fluid_gc_1500aa_250_ml_pack-36627844/,250 mL DOT 3,0.25,documented (price note: 250 mL)
+PRC_018,Maruti Suzuki Dzire,coolant,Genuine_OEM,OEM,327,https://boodmo.com/catalog/part-super_long_life_coolant_1l-58466273/,1L Super Long Life Blue,1,documented (price note: 1 L)
+PRC_019,Tata Punch,oil_filter,Genuine_OEM,OEM,179,https://boodmo.com/catalog/part-oil_filter_assy-37468296/,,,
+PRC_020,Tata Punch,air_filter,Genuine_OEM,OEM,505,https://boodmo.com/catalog/part-571509130123-50576840/,,,
+PRC_021,Tata Punch,cabin_filter,Genuine_OEM,OEM,173,https://boodmo.com/catalog/part-544283400302-52566921/,,,
+PRC_022,Tata Punch,spark_plugs,Genuine_OEM,OEM,166,https://boodmo.com/catalog/part-tatatelco_885557159902-58392228/,,,
+PRC_023,Tata Punch,brake_fluid,Aftermarket,Bosch,147,https://boodmo.com/catalog/part-brake_fluid-6744234/,Tata DOT 4 frequently out of stock. Most independent garages use third-party brake fluid.,0.25,assumed 250 mL: Rs 588/L is close to Maruti Rs 696/L; verify
+PRC_024,Tata Punch,coolant,Aftermarket,Golden Cruiser,180,https://boodmo.com/catalog/part-coolant_blue_1l_force_motors_genuine-52565026/,Golden Cruiser is Tata's primary OEM coolant supplier ,1,assumed 1 L; verify
+PRC_025,Tata Nexon,oil_filter,Genuine_OEM,OEM,179,https://boodmo.com/catalog/part-oil_filter_assy-37468296/,,,
+PRC_026,Tata Nexon,air_filter,Genuine_OEM,OEM,502,https://boodmo.com/catalog/part-air_filter_element_assy-37962810/,,,
+PRC_027,Tata Nexon,cabin_filter,Genuine_OEM,OEM,371,https://boodmo.com/catalog/part-543883403601-53163629/?srsltid=AYCX9vJP-ZzH_RZumA9-g3og3ERwdJGpPXrEPgw4Nsbg_JcqisFrJWw4J6k,,,
+PRC_028,Tata Nexon,spark_plugs,Genuine_OEM,OEM,293,https://boodmo.com/catalog/part-spark_plug_yr5me0-39703217/,,,
+PRC_029,Tata Nexon,brake_fluid,Aftermarket,Bosch,147,https://boodmo.com/catalog/part-brake_fluid-6744234/,Tata DOT 4 frequently out of stock. Most independent garages use third-party brake fluid.,0.25,assumed 250 mL: Rs 588/L is close to Maruti Rs 696/L; verify
+PRC_030,Tata Nexon,coolant,Aftermarket,Golden Cruiser,147,https://boodmo.com/catalog/part-coolant_blue_1l_force_motors_genuine-52565026/,Golden Cruiser is Tata's primary OEM coolant supplier ,1,assumed 1 L; verify
+PRC_031,Hyundai Creta,oil_filter,Genuine_OEM,OEM,460,https://boodmo.com/catalog/part-service_kit_oil_filter-42966982/,,,
+PRC_032,Hyundai Creta,air_filter,Genuine_OEM,OEM,386,https://boodmo.com/catalog/part-filter_air_cleaner-40576395/,,,
+PRC_033,Hyundai Creta,cabin_filter,Genuine_OEM,OEM,474,https://boodmo.com/catalog/part-filter_assy_air-9088806/,,,
+PRC_034,Hyundai Creta,fuel_filter,Genuine_OEM,OEM,970,https://boodmo.com/catalog/part-filter_cartridge-38473974/,,,
+PRC_035,Hyundai Creta,brake_fluid,Aftermarket,Bosch,147,https://boodmo.com/catalog/part-brake_fluid-6744234/,Hyundai DOT 4 frequently out of stock. Most independent garages use third-party brake fluid.,0.25,assumed 250 mL: Rs 588/L is close to Maruti Rs 696/L; verify
+PRC_036,Hyundai Creta,coolant,Genuine_OEM,OEM,312,https://boodmo.com/catalog/part-hyundai_genuine_super_long_life_pre_mixed_50_50_coolant_1l_pink-58833015/,,1,assumed 1 L; verify
+PRC_037,Maruti Suzuki Ertiga,oil_filter,Genuine_OEM,OEM,110,https://boodmo.com/catalog/part-assy_oil_filter-4432590/,,,
+PRC_038,Maruti Suzuki Ertiga,air_filter,Genuine_OEM,OEM,265,https://boodmo.com/catalog/part-element-58208611/,,,
+PRC_039,Maruti Suzuki Ertiga,cabin_filter,Genuine_OEM,OEM,479,https://boodmo.com/catalog/part-cabin_air_filter_pm_2_5_baleno-50392823/,,,
+PRC_040,Maruti Suzuki Ertiga,spark_plugs,Genuine_OEM,OEM,1425,https://boodmo.com/catalog/part-plug_spark-58237760/,,,
+PRC_041,Maruti Suzuki Ertiga,brake_fluid,Genuine_OEM,OEM,174,https://boodmo.com/catalog/part-brake_fluid_gc_1500aa_250_ml_pack-36627844/,250 mL DOT 3,0.25,documented (price note: 250 mL)
+PRC_042,Maruti Suzuki Ertiga,coolant,Genuine_OEM,OEM,327,https://boodmo.com/catalog/part-super_long_life_coolant_1l-58466273/,1L Super Long Life Blue,1,documented (price note: 1 L)
+PRC_043,Tata Punch EV,cabin_filter,Genuine_OEM,OEM,173,https://boodmo.com/catalog/part-544283400302-52566921/,,,
+PRC_044,Tata Punch EV,brake_fluid,Aftermarket,Bosch,147,https://boodmo.com/catalog/part-brake_fluid-6744234/,Tata DOT 4 frequently out of stock. Most independent garages use third-party brake fluid.,0.25,assumed 250 mL: Rs 588/L is close to Maruti Rs 696/L; verify
+PRC_045,Tata Punch EV,coolant,Aftermarket,Golden Cruiser,180,https://boodmo.com/catalog/part-coolant_blue_1l_force_motors_genuine-52565026/,Golden Cruiser is Tata's primary OEM coolant supplier ,1,assumed 1 L; verify
+PRC_046,Tata Punch EV,reduction_gear_oil,Genuine_OEM,OEM,768,"Castrol BOT 350M (SAE 75W, 0.9 L or 1.3 L)",Prices and availability for actual EV transmission oil N/A. Using Idemitsu as benchmark.https://boodmo.com/catalog/part-gear_oil_75w_90-58451735/?srsltid=AY6E961Zi2ow7HidxyvLhLJLKmAVN5jlmWSNxxlTQGT2X9kqGJagPiT4,1,assumed 1 L; verify on the Boodmo listing
+PRC_047,Tata Nexon EV,cabin_filter,Genuine_OEM,OEM,371,https://boodmo.com/catalog/part-543883403601-53163629/?srsltid=AYCX9vJP-ZzH_RZumA9-g3og3ERwdJGpPXrEPgw4Nsbg_JcqisFrJWw4J6k,,,
+PRC_048,Tata Nexon EV,brake_fluid,Aftermarket,Bosch,147,https://boodmo.com/catalog/part-brake_fluid-6744234/,Tata DOT 4 frequently out of stock. Most independent garages use third-party brake fluid.,0.25,assumed 250 mL: Rs 588/L is close to Maruti Rs 696/L; verify
+PRC_049,Tata Nexon EV,coolant,Aftermarket,Golden Cruiser,147,https://boodmo.com/catalog/part-coolant_blue_1l_force_motors_genuine-52565026/,Golden Cruiser is Tata's primary OEM coolant supplier ,1,assumed 1 L; verify
+PRC_050,Tata Nexon EV,reduction_gear_oil,Genuine_OEM,OEM,768,"Castrol BOT130M (SAE 75W90, 0.9 L)",Prices and availability for actual EV transmission oil N/A. Using Idemitsu as benchmark.https://boodmo.com/catalog/part-gear_oil_75w_90-58451735/?srsltid=AY6E961Zi2ow7HidxyvLhLJLKmAVN5jlmWSNxxlTQGT2X9kqGJagPiT4,1,assumed 1 L; verify on the Boodmo listing
+PRC_051,Toyota Innova Hycross,oil_filter,Genuine_OEM,OEM,685,https://boodmo.com/catalog/part-9091510009-38388071/,,,
+PRC_052,Toyota Innova Hycross,air_filter,Genuine_OEM,OEM,2419,https://boodmo.com/catalog/part-element_sub_assy_air_cleaner_filter-58408871/,,,
+PRC_053,Toyota Innova Hycross,cabin_filter,Genuine_OEM,OEM,2165,https://boodmo.com/catalog/part-87139_0k050-39666314/,,,
+PRC_054,Toyota Innova Hycross,spark_plugs,Genuine_OEM,OEM,446,https://boodmo.com/catalog/part-plug_spark-58382578/,,,
+PRC_055,Toyota Innova Hycross,brake_fluid,Aftermarket,Bosch,147,https://boodmo.com/catalog/part-brake_fluid-6744234/,Toyota DOT 4 frequently out of stock. Most independent garages use third-party brake fluid.,0.25,assumed 250 mL: Rs 588/L is close to Maruti Rs 696/L; verify
+PRC_056,Toyota Innova Hycross,coolant,Genuine_OEM,OEM,352,https://jkautomotive.co.in/shop/automotive-fluids/coolant-antifreeze/08889-80074-super-long-life-coolant-toyota-can-of-1-litre-original-toyota/?utm_source=Google%20Shopping&utm_campaign=GMC&utm_medium=cpc&utm_term=adtribes,,1,assumed 1 L; verify
+PRC_057,Toyota Innova Hycross,hybrid_battery_cooling_filter,Genuine_OEM,OEM,465,https://boodmo.com/catalog/part-filter_hv_battery_intake_no_1-58408905/,,,
