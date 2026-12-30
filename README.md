@@ -18,7 +18,7 @@ Tools: SQL Server (T-SQL) and Power BI.
 
 | Measure | Result |
 |---|---|
-| Cars in operation (modelled) | 4,258,578 |
+| Cars in operation (modelled) | 42,58,578 |
 | Scheduled-parts cost | ₹343.0 crore (₹805 per car) |
 | Top 3 parts | Cabin filter ₹74.8, oil filter ₹74.3, spark plugs ₹73.4 crore |
 | Top states | Maharashtra ₹44.2, Uttar Pradesh ₹37.9, Gujarat ₹30.7 crore |
